@@ -1,0 +1,25 @@
+{
+  "orders": [
+    {
+      "order_id": "PO-1001",
+      "supplier": "Acme Corp",
+      "product": "Industrial Widget A",
+      "quantity": 10,
+      "unit_price": 12.50
+    },
+    {
+      "order_id": "PO-1002",
+      "supplier": "Globex Supplies",
+      "product": "Steel Bracket 40mm",
+      "quantity": 250,
+      "unit_price": 3.99
+    },
+    {
+      "order_id": "PO-1003",
+      "supplier": "Initech Ltd",
+      "product": "Safety Gloves (L)",
+      "quantity": 75,
+      "unit_price": 8.25
+    }
+  ]
+}

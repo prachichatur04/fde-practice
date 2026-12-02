@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <order_id>PO-4001</order_id>
+    <supplier>Acme Corp</supplier>
+    <product>Widget C</product>
+    <quantity>-3</quantity>
+    <unit_price>9.99</unit_price>
+  </order>
+  <order>
+    <order_id>PO-4002</order_id>
+    <supplier>Globex Supplies</supplier>
+    <quantity>12</quantity>
+    <unit_price>4.50</unit_price>
+  </order>
+  <order>
+    <order_id>PO-4003</order_id>
+    <supplier>Initech Ltd</supplier>
+    <product>Printer Toner</product>
+    <quantity>6</quantity>
+    <unit_price>abc</unit_price>
+  </order>
+  <order>
+    <order_id>PO 4004!</order_id>
+    <supplier>Stark Components</supplier>
+    <product>Fuse 10A</product>
+    <quantity>40</quantity>
+    <unit_price>0.80</unit_price>
+  </order>
+</orders>

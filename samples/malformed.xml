@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<order>
+  <order_id>PO-3006</order_id>
+  <supplier>Wayne Logistics</supplier>
+  <product>Pallet Wrap Film</product>
+  <quantity>60</quantity>
+  <unit_price>15.75</unit_pric>
+</order>

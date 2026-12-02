@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<orders>
+  <order>
+    <order_id>PO-2001</order_id>
+    <supplier>Umbrella Industrial</supplier>
+    <product>Hydraulic Pump HP-200</product>
+    <quantity>4</quantity>
+    <unit_price>1450.00</unit_price>
+  </order>
+  <order>
+    <order_id>PO-2002</order_id>
+    <supplier>Stark Components</supplier>
+    <product>Copper Wire 2.5mm (100m)</product>
+    <quantity>30</quantity>
+    <unit_price>64.90</unit_price>
+  </order>
+  <order>
+    <order_id>PO-2003</order_id>
+    <supplier>Wayne Logistics</supplier>
+    <product>Pallet Wrap Film</product>
+    <quantity>120</quantity>
+    <unit_price>15.75</unit_price>
+  </order>
+</orders>

@@ -1,0 +1,7 @@
+{
+  "order_id": "PO-3001",
+  "supplier": "Acme Corp",
+  "product": "Industrial Widget B",
+  "quantity": 20,
+  "unit_price": 18.75
+}

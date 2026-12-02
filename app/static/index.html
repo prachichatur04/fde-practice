@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Supplier Order Integration Portal</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header>
+    <h1>Supplier Order Integration Portal</h1>
+    <p class="subtitle">Upload purchase orders (JSON or XML, up to 1 MB). Valid orders go to the ERP.</p>
+  </header>
+
+  <main>
+    <section class="stats" id="stats" aria-label="Processing totals">
+      <div class="stat"><span class="label">Uploads</span><span class="value" data-key="uploads">0</span></div>
+      <div class="stat"><span class="label">Orders processed</span><span class="value" data-key="total_orders">0</span></div>
+      <div class="stat ok"><span class="label">Sent to ERP</span><span class="value" data-key="success">0</span></div>
+      <div class="stat bad"><span class="label">Failed</span><span class="value" data-key="failed">0</span></div>
+      <div class="stat"><span class="label">Invalid</span><span class="value" data-key="invalid">0</span></div>
+      <div class="stat"><span class="label">Duplicate</span><span class="value" data-key="duplicate">0</span></div>
+      <div class="stat"><span class="label">ERP errors</span><span class="value" data-key="erp_error">0</span></div>
+    </section>
+
+    <section class="card">
+      <h2>Upload orders</h2>
+      <form id="upload-form">
+        <input type="file" id="file-input" name="file" accept=".json,.xml" required>
+        <button type="submit" id="upload-btn">Upload and process</button>
+      </form>
+      <div id="message" class="message" role="status" hidden></div>
+    </section>
+
+    <section class="card" id="detail-card" hidden>
+      <h2 id="detail-title">Upload results</h2>
+      <table>
+        <thead>
+          <tr><th>Order ID</th><th>Status</th><th>ERP reference</th><th>Details</th></tr>
+        </thead>
+        <tbody id="detail-body"></tbody>
+      </table>
+    </section>
+
+    <section class="card">
+      <div class="card-head">
+        <h2>Processing history</h2>
+        <button type="button" class="secondary" id="refresh-btn">Refresh</button>
+      </div>
+      <table>
+        <thead>
+          <tr><th>#</th><th>Received (UTC)</th><th>File</th><th>Type</th><th>Orders</th><th>Success</th><th>Failed</th></tr>
+        </thead>
+        <tbody id="history-body">
+          <tr><td colspan="7" class="empty">No uploads yet.</td></tr>
+        </tbody>
+      </table>
+      <p class="hint">Click a row to see its order results.</p>
+    </section>
+  </main>
+
+  <script src="/app.js"></script>
+</body>
+</html>
